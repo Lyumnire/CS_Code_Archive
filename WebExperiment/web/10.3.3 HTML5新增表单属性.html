@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>HTML5新增表单属性</title>
+<style>
+  fieldset { border: 1px dashed gray; border-radius: 10px; background: #f6f6f6; }
+</style>
+</head>
+<body>
+<form action=" " method="post" id="form1" autocomplete="on">
+<!--
+  novalidate属性示例要改用下行代码：
+  <form action=" " method="post" id="form1" autocomplete="on" novalidate="true">
+-->
+  <fieldset>
+    <legend>autocomplete属性示例</legend>
+    <p>如果单击用户名输入框没有弹出选项，可先填写并提交此表单，然后重载页面，来查看自动完成功能是如何工作的。</p>
+    <p>请注意，表单的自动完成功能是打开的，而e-mail域是关闭的。</p>
+    用户名：<input type="text" name="username" /><br />
+    密　码：<input type="password" name="password" /><br />
+    E-mail：<input type="email" name="email" autocomplete="off" />
+  </fieldset>
+  <fieldset>
+    <legend>autofocus属性示例</legend>
+    <p>页面加载时下面的域是否自动获得了焦点？</p>
+    <label for="search">搜索：</label>
+    <input type="search" name="search" id="search" autofocus="autofocus">
+  </fieldset>
+
+  <fieldset>
+    <legend>form override属性示例</legend>
+    <p>表单重写属性（form override attributes）允许您重写form元素的某些属性设定。
+      表单重写属性有：formaction重写表单的action属性；formenctype重写表单的enctype属性；formmethod重写表单的method属性；formnovalidate重写表单的novalidate属性；formtarget重写表单的target属性。
+      表单重写属性适用于submit和image类型的input元素。
+      </p>
+    <input type="submit" formaction="demo_admin.php" value="Submit as admin">
+    <br />
+    <input type="submit" formnovalidate="true" value="Submit without validation">
+  </fieldset>
+  <fieldset>
+    <legend>multiple属性示例</legend>
+    <p>浏览文件时，请试着选择多个文件。下面是multiple属性的完整写法。</p>
+    选择图片： <input type="file" name="multifile" multiple="multiple">
+    <p>试一下电子邮箱是否可以输入用英文逗号分隔的多个邮箱地址。下面是multiple属性的简写形式。</p>
+    电子邮箱： <input type="email" name="youremail" multiple>
+  </fieldset>
+  <fieldset>
+    <legend>novalidate属性示例</legend>
+    <p>novalidate="true"添加到form元素的开始标签中后，下面的邮箱地址中不输入“@”然后提交就不会出现验证提示了。</p>
+    <p>注意：前面form开始标签要加上此属性才能看到效果。</p>
+    电子邮箱： <input type="url" name="novaliemail">
+  </fieldset>
+  <fieldset>
+    <legend>pattern属性示例</legend>
+    <p>想学正则表达式的请自行到网上搜索。</p>
+    国家代码：<input type="text" name="country_code" pattern="[A-z]{3}" title="三个字符的国家代码"><br>
+    邮政编码：<input type="text" name="postal_code" pattern="[0-9]{6}" title="六位数字">
+  </fieldset>
+  <fieldset>
+    <legend>placeholder属性示例</legend>
+    <p>输入框中的灰色文字就是提示内容。</p>
+    年龄：<input type="text" name="age" pattern="130|((1[0-1]|\d)?\d)" placeholder="超过130岁的只能改规则了">    
+  </fieldset>
+  <fieldset>
+    <legend>required属性示例</legend>
+    <p>必须勾选下面的复选框才能提交成功。</p>
+    <input type="checkbox" name="agree" value="1" required="required">我已阅读并同意遵守本网规定的全部规则。    
+  </fieldset>
+  <br>
+  <input type="submit" value="提交">
+  <input type="reset" value="重置">
+</form>
+
+<fieldset>
+  <legend>form属性示例</legend>
+  <p>本部分的位置位于form元素之外，但通过form属性设置，仍然是表单的一部分。</p>
+  <p>number类型用于显示只能包含数值内容的文本输入框。还可以用max和min属性限定数值的最大值和最小值范围。</p>
+  <label for="number">数字：</label>
+  <input type="number" name="number" id="number" form="form1">
+</fieldset>
+
+</body>
+</html>

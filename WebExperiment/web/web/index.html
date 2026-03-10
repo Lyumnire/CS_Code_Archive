@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>网上购物商城</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="width: 778px;" class="alldiv">
+        <div id = "logo"></div>
+        <div id = "navigation">
+            <p ><a href="#">商城首页</a>|<a href="#">个人资料</a>|<a href="#">购物车</a>|<a href="#">订单信息</a>|<a href="#">使用帮助</a>|<a href="#">注销</a></p>
+        </div>
+        <div id = "left_column">
+            <div id="left_top">
+                <form name = "form1" id = "form1" method = "POST"action="">
+                    <label for="username">用户名:</label>
+                    <input type="text" size = "10"> <br>
+                    <label for="pwd">密&nbsp;&nbsp;&nbsp;&nbsp;码:</label>
+                    <input type="password" size="10"> <br>
+                    <input type="button" name="ok" value="确定">
+                    <input type="reset" name="reset" value="重置">
+                </form>
+            </div>
+            <div id = "left_bottom">
+                <ul>
+                    <li>Dell笔记本2091</li>
+                    <li>联想笔记本X200</li>
+                    <li>联想台式机5100</li>
+                    <li>HP台式机4212-A</li>
+                </ul>
+            </div>
+        </div>
+        <div id = "right_content">
+            <div class="searchbar">
+                <img src="images/search.gif" alt="">
+                商品名称：<input type="text" size="10">
+                商品种类：
+                <select name="s1" id="s1">
+                    <option value="1">台式机</option>
+                    <option value="2">笔记本</option>
+                </select>
+                <input type="button" value="搜索">
+            </div>
+            <div class="product">
+                <div class="productitem">
+                    <img src="images/product.jpg" alt="Dell 笔记本" class = "product_img">
+                    <div class="product_info">
+                        <h4>Dell笔记本2091</h4>
+                        <p class="bar">
+                            <span>商品类别：数码产品</span> 
+                            <span>单价：<span class="price">¥6,500.00 元</span></span>
+                        </p>
+
+                        <p class="description">
+                            商品简介：价格，规格配备及产品供应状况随时更改，恕不另行通知。变更更可能在Dell确认接管订单时发生。除非另行说明，以上价格均包含适用的税收。我们尽力检查错误，但不负任何责任可由疏忽造成的网页上的错误。此文中提及的其它商标及名称归这些机构的商标及名称或其产品。Dell并不拥有其它商标及商品名称的权利。
+                        </p>
+                    </div>
+
+                </div>
+                <div class="productitem">
+                    <img src="images/product.jpg" alt="联想 笔记本" class = "product_img">
+                    <div class="product_info">
+                        <h4>联想笔记本X200</h4>
+                        <p class="bar">
+                            <span>商品类别：数码产品</span> 
+                            <span>单价：<span class="price">¥9,600.00 元</span></span>
+                        </p>
+                        <p class="description">
+                            商品简介：价格，规格配备及产品供应状况随时更改，恕不另行通知。变更更可能在联想确认接管订单时发生。除非另行说明，以上价格均包含适用的税收。我们尽力检查错误，但不负任何责任可由疏忽造成的网页上的错误。此文中提及的其它商标及名称归这些机构的商标及名称或其产品。联想并不拥有其它商标及商品名称的权利。
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id = "bottomline"></div>
+        <div id = "footer">CopyRight &copy; 2009-2012 版权所有</div>
+
+    </div>
+    
+</body>
+</html>

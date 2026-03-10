@@ -1,0 +1,40 @@
+# Project: Practice2
+# Makefile created by Red Panda C++ 3.0.2814
+
+CXX      = "g++.exe"
+CC       = "gcc.exe"
+WINDRES  = "windres.exe"
+RM       = del /q /f
+CD       = cd /d
+LIBS     = "-static" "-static-libgcc" "-static-libstdc++" "-lpthread"
+INCS     = 
+CXXINCS  = 
+CXXFLAGS = $(CXXINCS) "-g3" "-pipe" "-Wall" "-D_DEBUG"
+CFLAGS   = $(INCS) "-g3" "-pipe" "-Wall" "-D_DEBUG"
+WINDRESFLAGS = 
+RES      = Practice2_private.res
+OBJ      = main.o ../Practice1\conio.o $(RES)
+BIN      = Practice2.exe
+LINKOBJ  = "main.o" "../Practice1\conio.o" "Practice2_private.res"
+CLEANOBJ = "main.o" "..\Practice1\conio.o" "Practice2_private.res" "Practice2.exe"
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	-$(RM) $(CLEANOBJ) >NUL 2>&1
+
+Practice2.exe: $(OBJ)
+
+	$(CXX) $(LINKOBJ) -o "Practice2.exe" $(LIBS)
+
+main.o: main.cpp
+	$(CXX) -c "main.cpp" -o "main.o" $(CXXFLAGS)  -finput-charset=UTF-8 -fexec-charset=gbk
+
+../Practice1\conio.o: ../Practice1/conio.cpp ../Practice1/conio.h
+	$(CXX) -c "../Practice1/conio.cpp" -o "../Practice1\conio.o" $(CXXFLAGS) 
+
+Practice2_private.res: Practice2_private.rc 
+	$(WINDRES) -i "Practice2_private.rc" --input-format=rc -o "Practice2_private.res" -O coff $(WINDRESFLAGS) 
+

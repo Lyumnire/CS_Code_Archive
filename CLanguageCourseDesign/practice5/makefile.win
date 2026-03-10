@@ -1,0 +1,40 @@
+# Project: practice5
+# Makefile created by Red Panda C++ 3.0.2814
+
+CXX      = "g++.exe"
+CC       = "gcc.exe"
+WINDRES  = "windres.exe"
+RM       = del /q /f
+CD       = cd /d
+LIBS     = "-Wl,--stack,12582912" "-static" "-static-libgcc" "-static-libstdc++" "-lpthread"
+INCS     = 
+CXXINCS  = 
+CXXFLAGS = $(CXXINCS) "-g3" "-pipe" "-Wall" "-D_DEBUG"
+CFLAGS   = $(INCS) "-g3" "-pipe" "-Wall" "-D_DEBUG"
+WINDRESFLAGS = 
+RES      = practice5_private.res
+OBJ      = conio.o main.o $(RES)
+BIN      = practice5.exe
+LINKOBJ  = "conio.o" "main.o" "practice5_private.res"
+CLEANOBJ = "conio.o" "main.o" "practice5_private.res" "practice5.exe"
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	-$(RM) $(CLEANOBJ) >NUL 2>&1
+
+practice5.exe: $(OBJ)
+
+	$(CXX) $(LINKOBJ) -o "practice5.exe" $(LIBS)
+
+conio.o: conio.cpp conio.h
+	$(CXX) -c "conio.cpp" -o "conio.o" $(CXXFLAGS)  -finput-charset=UTF-8 -fexec-charset=gbk
+
+main.o: main.cpp conio.h
+	$(CXX) -c "main.cpp" -o "main.o" $(CXXFLAGS)  -finput-charset=UTF-8 -fexec-charset=gbk
+
+practice5_private.res: practice5_private.rc 
+	$(WINDRES) -i "practice5_private.rc" --input-format=rc -o "practice5_private.res" -O coff $(WINDRESFLAGS) 
+

@@ -1,0 +1,129 @@
+@charset "UTF-8";
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "微软雅黑", sans-serif;
+    background-color: #f4f4f4; 
+    color: #333;
+}
+
+
+#header {
+    background-color: #336699; 
+    color: white;
+    height: 100px;
+    line-height: 100px; 
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+#nav {
+    background-color: #333;
+    height: 40px;
+    line-height: 40px;
+}
+
+#nav ul {
+    list-style-type: none; 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#nav li {
+    display: inline; 
+    margin: 0 20px;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none; 
+    font-size: 16px;
+}
+
+#nav a:hover {
+    color: #ffcc00; 
+}
+
+
+#container {
+    width: 900px; 
+    margin: 20px auto; 
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    min-height: 400px; 
+    overflow: hidden; 
+}
+
+
+#footer {
+    background-color: #333;
+    color: #999;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+    font-size: 12px;
+    clear: both; 
+}
+
+
+.intro-box {
+    border: 1px dashed #336699;
+    padding: 20px;
+    margin-top: 20px;
+    line-height: 1.8em;
+}
+
+
+table.resume-table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 10px;
+}
+table.resume-table td, table.resume-table th {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+table.resume-table th {
+    background-color: #eee;
+}
+
+
+.photo-box {
+    width: 180px; 
+    height: 240px; 
+    float: left;
+    margin: 15px 5px; 
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 5px;
+    background-color: #fff; 
+    position: relative;
+}
+.photo-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; 
+    border-radius: 4px;
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: inline-block;
+    width: 80px;
+    font-weight: bold;
+}
+.btn-submit {
+    background-color: #336699;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+}

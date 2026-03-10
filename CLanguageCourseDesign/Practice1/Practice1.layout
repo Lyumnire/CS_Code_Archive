@@ -1,0 +1,21 @@
+[
+    {
+        "caretX": 9,
+        "caretY": 19,
+        "filename": "D:/CLanguageCourseDesign/Practice1/main.cpp",
+        "focused": true,
+        "isOpen": true,
+        "left": 0,
+        "order": 0,
+        "top": 0
+    },
+    {
+        "caretX": 91,
+        "caretY": 71,
+        "filename": "D:/CLanguageCourseDesign/Practice1/conio.h",
+        "focused": false,
+        "isOpen": true,
+        "left": 0,
+        "top": 2680
+    }
+]

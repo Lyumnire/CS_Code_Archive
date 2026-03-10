@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留言板</title>
+    <style>
+
+        body {
+            text-align: center; 
+            font-family: "黑体", sans-serif; 
+	    background-image:url("./bj.jpg");
+	    background-repeat: no-repeat;
+            background-position: top center; 
+            background-attachment: fixed;
+	    background-size: cover;
+        }
+
+        table {
+            margin: 0 auto; 
+            width: 600px;   
+        }
+
+        ul {
+            list-style-type: none; 
+            padding: 0;           
+            margin: 0;
+            text-align: left;      
+        }
+
+        li {
+            border-bottom: 1px dashed #ccc; 
+            padding: 5px 0;
+            margin-bottom: 5px;
+        }
+
+        textarea {
+            width: 90%;
+            padding: 5px;
+            resize: none;
+        }
+
+        li span {
+            float: right;
+            cursor: pointer;
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td align="center" class="lyb">&nbsp;</td>
+        </tr>
+        <tr>
+            <td align="center" class="lyb" style="font-size: 24px; font-weight: bold;">留言板</td>
+        </tr>
+        <tr>
+            <td align="center">
+                <textarea name="msg" id="msg" cols="30" rows="5" placeholder=""></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td align="center"><input type="submit" name="btm" id="btn" value="提交" /></td>
+        </tr>
+        <tr>
+            <td align="center">
+                <input type="button" name="sjxs" id="sjxs" value="时间显示" onclick="showtime()"/>
+                <input type="button" name="tz" id="tz" value="停止" onclick="stoptime()"/>
+                <label for="txt"></label>
+                <input type="text" name="txt" id="txt" class="centre"/>
+            </td>
+        </tr>
+        <tr>
+            <td height="83" align="center">
+                <div id="box" style="text-align: left; width: 90%;"></div>
+            </td>
+        </tr>
+        <tr>
+            <td height="191" align="center">
+                <p>&nbsp;</p>
+            </td>
+        </tr>
+    </table>
+
+    <script type="text/javascript">
+        var box = document.getElementById("box");
+        var ul = document.createElement("ul");
+        box.appendChild(ul);
+        var btn = document.getElementById("btn");
+        var msg = document.getElementById("msg"); 
+        var n = 0;
+        
+        btn.onclick = function(){
+            if(msg.value == ""){
+                alert("请输入留言内容！");
+            } else {
+                n++;
+                var li = document.createElement("li");
+                
+                li.innerHTML = n + "楼：" + msg.value + "<span>X</span>";
+                
+                var lis = document.getElementsByTagName("li");
+                
+                if(n === 1){
+                    ul.appendChild(li);
+                } else {
+                    ul.insertBefore(li, lis[0]);
+                }
+
+                msg.value = ""; 
+
+                var span = document.getElementsByTagName("span");
+                
+                for(var i = 0; i < span.length; i++){
+                    span[i].onclick = function(){
+                        ul.removeChild(this.parentNode);
+                        n--; 
+                    }
+                }
+            } 
+        } 
+    </script>
+
+    <script type="text/javascript">
+    var t; 
+    function stoptime(){
+        clearTimeout(t);
+    }
+    function showtime(){
+        var now = new Date(); 
+        var h = now.getHours();
+        var m = now.getMinutes();
+        var s = now.getSeconds();
+        var obj = document.getElementById("txt");
+        obj.value = h + ":" + m + ":" + s ;
+        t = setTimeout("showtime()", 1000) 
+    }
+    </script>
+</body>
+</html>

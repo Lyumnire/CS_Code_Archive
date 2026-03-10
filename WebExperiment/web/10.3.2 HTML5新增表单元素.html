@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>HTML5新增表单元素</title>
+<style>
+  fieldset { border: 1px dashed gray; border-radius: 10px; background: #f6f6f6; }
+</style>
+</head>
+<body>
+<form action="index.php" method="post" oninput="px.value=parseInt(pa.value)+parseInt(pb.value)">
+  <fieldset>
+    <legend>datalist元素示例</legend>
+    <p>点击文本框右边的下拉按钮选择datalist项</p>
+    <label for="url">网页：</label>
+    <input type="url" list="url_list" name="link" />
+    <datalist id="url_list">
+      <option label="W3school" value="http://www.w3school.com.cn" />
+      <option label="Baidu" value="https://www.baidu.com" />
+      <option label="Yuexiu" value="http://www.yxc.cn" />
+    </datalist>
+  </fieldset>
+  <fieldset>
+    <legend>output元素示例</legend>
+    <p>输出元素output用于显示各类输出结果，可以和表单oninput事件配合使用，动态变化输出结果。</p>
+    <input type="range" id="pa" value="50">100
+    +<input type="number" id="pb" value="50">
+    =<output name="px" for="pa pb"></output>
+  </fieldset>
+  <fieldset>
+    <legend>keygen元素示例</legend>
+    <p>可能个别浏览器无法显示下拉框</p>
+    用户名：<input type="text" name="usr_name" />
+    加　密：<keygen name="security" />
+  </fieldset>
+  <br>
+  <input type="submit" value="提交">
+  <input type="reset" value="重置">
+</form>
+
+</body>
+</html>

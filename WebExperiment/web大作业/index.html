@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>XYY的个人网站 - 首页</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+    <script>
+        function showTime() {
+            var now = new Date();
+            var h = now.getHours();
+            var m = now.getMinutes();
+            var s = now.getSeconds();
+            
+            m = m < 10 ? "0" + m : m;
+            s = s < 10 ? "0" + s : s;
+            
+            var timeString = "当前时间：" + h + ":" + m + ":" + s;
+            
+            document.getElementById("clock").innerHTML = timeString;
+        }
+
+        setInterval("showTime()", 1000);
+    </script>
+</head>
+<body>
+
+    <div id="header">
+        欢迎来到我的个人空间
+    </div>
+
+    <div id="nav">
+        <ul>
+            <li><a href="index.html">网站首页</a></li>
+            <li><a href="about.html">个人简历</a></li>
+            <li><a href="album.html">我的相册</a></li>
+            <li><a href="contact.html">给我留言</a></li>
+        </ul>
+    </div>
+
+    <div id="container">
+        <h1>人，你好!</h1>
+        <hr>
+        
+        <div id="clock" style="color: red; font-weight: bold; margin-bottom: 20px;">
+            正在加载时间...
+        </div>
+
+        <div class="intro-box">
+            <p>你好！我是软猫工程专业的猫。欢迎来到我的主页。</p>
+            <p>在这里你可以了解我的经历，查看我的摄影作品，或者通过留言板与我联系。</p>
+            <img src="img/rjl.jpg" alt="" style="display:block; margin: 15px auto; width: 300px; max-width: 90%; border-radius: 8px; box-shadow: 2px 2px 8px rgba(0,0,0,0.3);">
+        </div>
+        
+    
+        </div>
+
+    <div id="footer">
+        版权所有 &copy; 2025 谢雨杨 保留一切权利
+    </div>
+
+</body>
+</html>

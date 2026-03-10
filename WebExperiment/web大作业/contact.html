@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>联系我</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+    <script>
+        function checkForm() {
+            
+            var name = document.getElementById("username").value;
+            var content = document.getElementById("content").value;
+            
+            
+            if (name == "") {
+                alert("人，请输入您的姓名！"); 
+                return false; 
+            }
+            
+            if (content == "") {
+                alert("人，请输入留言内容！");
+                return false;
+            }
+            
+            alert("留言提交成功，谢谢人！");
+            return true; 
+        }
+    </script>
+</head>
+<body>
+
+    <div id="header">
+        给我留言
+    </div>
+
+    <div id="nav">
+        <ul>
+            <li><a href="index.html">网站首页</a></li>
+            <li><a href="about.html">个人简历</a></li>
+            <li><a href="album.html">我的相册</a></li>
+            <li><a href="contact.html">给我留言</a></li>
+        </ul>
+    </div>
+
+    <div id="container">
+        <h2>访客留言板</h2>
+        <p>人，欢迎提出宝贵的建议，请填写下表。</p>
+        
+        <form action="#" method="post" onsubmit="return checkForm()">
+            
+            <div class="form-group">
+                <label for="username">姓名：</label>
+                <input type="text" id="username" name="username" placeholder="请输入您的名字">
+            </div>
+
+            <div class="form-group">
+                <label for="email">邮箱：</label>
+                <input type="email" id="email" name="email"> </div>
+
+            <div class="form-group">
+                <label for="content">内容：</label>
+                <textarea id="content" name="content" rows="5" cols="40"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label></label> <input type="submit" value="提交" class="btn-submit">
+                <input type="reset" value="重置" class="btn-submit">
+            </div>
+            
+        </form>
+    </div>
+
+    <div id="footer">
+        版权所有 &copy; 2025 谢雨杨 保留一切权利
+    </div>
+
+</body>
+</html>

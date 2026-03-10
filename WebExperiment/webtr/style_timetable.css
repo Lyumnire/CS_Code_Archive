@@ -1,0 +1,80 @@
+@charset "utf-8";
+
+.biaoti{
+    color:#eef1f5; 
+    background-color: #70b3f5;
+    font-size: 30px;
+    text-align: center;
+}
+td{
+
+   border: 1px solid #abcedf;
+}
+body{
+
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+.backlink {
+    position: fixed;
+    left: 420%;
+    padding: 10px 20px;
+    background-color: rgb(191, 146, 239);
+    color: seagreen;
+    text-decoration: none;
+    border-radius: 5px;
+    z-index: 1000;
+    transition: all 0.3s ease; 
+}
+
+.backlink:hover{
+    background-color: #0056b3;
+}
+
+
+  .nav-links {
+  display: flex;
+  list-style: none;
+  }
+  
+  .nav-links li {
+  margin: 0;
+  }
+  
+  
+  .nav-links a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 20px 40px;
+  font-size: 18px;
+  transition: all 0.3s ease;
+  position: relative;
+  }
+  
+ 
+  .nav-links a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  }
+  
+  
+  .nav-links a::after {
+  content: ‘’;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background-color: white;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+  }
+  
+  .nav-links a:hover::after {
+  width: 80%;
+  }
+  

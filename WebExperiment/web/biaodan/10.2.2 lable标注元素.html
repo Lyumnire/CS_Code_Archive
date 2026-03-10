@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>lable标注元素</title>
+<style>
+  menu { padding: 0; }
+  li { list-style: none; display: inline-block; }
+</style>
+</head>
+<body>
+<form action="index.php " method="post" id="nameform">
+  <label for="name">用户名：</label>
+  <input type="text" name="name" id="name">
+  <br />
+  <label for="password">密　码：</label>
+  <input type="password" name="password" id="password">
+  <menu>
+    你喜欢的运动有：
+    <li><label><input type="checkbox" name="sports" value="outdoor" id="outdoor">户外运动</label></li>
+    <li><label><input type="checkbox" name="sports" value="ball" id="ball">球类运动</label></li>
+    <li><label><input type="checkbox" name="sports" value="running" id="running">跑步</label></li>
+  </menu>
+  <menu>
+    性别：
+    <li><label><input type="radio" name="gender" value="male" id="male">男</label></li>
+    <li><label><input type="radio" name="gender" value="female" id="female">女</label></li>
+    <li><label><input type="radio" name="gender" value="secrecy" id="secrecy" checked>保密</label></li>
+  </menu>
+  <input type="button" name="btn1" value="点我后悔" onclick="alert('你太low!')">
+  <br>
+  <input type="image" src="./images/confirm.gif" value="提交" alt="提交图像按钮" onclick="alert('你点了图像按钮')">
+  <br>
+  <label for="uploadfile">请选择要上传的文件：</label>
+  <input type="file" name="uploadfile" id="uploadfile" size="40">
+  <br>
+  <input type="hidden" name="hiddenfield" value="隐藏数据">
+  <br>
+  <input type="submit" value="提交"> <input type="reset" value="重置">
+</form>
+<p>用于第一个单选按钮的label位于form元素之外，但仍然是表单的一部分。请尝试点击下面的文本标注“男”可以切换到radio控件。</p>
+<label for="male" form="nameform">男</label>
+</body>
+</html>
